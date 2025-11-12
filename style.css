@@ -1,0 +1,1163 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Kaushan+Script&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#back {
+    background: linear-gradient(135deg, #640010, #a50018, #cc001f);
+    overflow-x: hidden;
+}
+
+.red-container {
+    /* background: linear-gradient(135deg, #640010, #a50018, #cc001f); */
+    max-width: 100%;
+    height: auto;
+}
+
+
+.red-navbar {
+    position: fixed;
+    top: 0;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 1000;
+}
+
+.left-red {
+    /* background-color: #fff; */
+    width: 40%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+
+.left-red a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    /* font-weight: bold;    */
+}
+
+.left-red a:hover {
+    border-bottom: 1.5px solid white;
+}
+
+.right-red span {
+    background-color: rgb(166, 126, 245);
+    display: flex;
+    width: 25px;
+    height: 25px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    right: 25px;
+}
+
+#lo {
+    font-family: "Kaushan Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 2px solid white;
+}
+
+.right-red {
+    color: white;
+    padding: 10px;
+    background-color: transparent;
+    border-radius: 50%;
+    border: 1.5px solid white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+
+.right-red:hover {
+    background-color: white;
+    color: black;
+    transform: rotate(360deg);
+}
+
+.ice-main-container {
+    /* background-color: #fff; */
+    width: 75%;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.ice-left-container {
+    /* background-color: yellowgreen; */
+    width: 40%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.ice-left-container h1 {
+    font-family: "Kaushan Script", cursive;
+    color: white;
+    font-size: 40px;
+    line-height: 1.2;
+    border-bottom: 3px solid white;
+    width: 80%;
+    cursor: pointer;
+}
+
+.ice-left-container p {
+    color: rgb(191, 170, 170);
+}
+
+.ice-btn {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    max-width: 40%;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.shop-btn {
+    text-decoration: none;
+}
+
+.ice-btn:hover {
+    background-color: pink;
+    border: 2px solid white;
+
+}
+
+.ice-btn p {
+    font-size: 10px;
+    font-weight: bold;
+    color: #640010;
+    
+    
+}
+
+.ice-btn p:hover {
+    color: white;
+}
+
+
+.ice-btn button {
+    background-color: #640010;
+    border: none;
+    padding: 5px;
+    border-radius: 50%;
+    color: white;
+}
+
+.ice-right-container img {
+    width: 400px;
+    height: 400px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.ice-right-container img:hover {
+    transform: rotate(360deg) scale(0.8);
+}
+
+
+
+.menu-main-container {
+    /* background: linear-gradient(135deg, #640010, #a50018, #cc001f); */
+    padding-top: 35px;
+    width: 100%;
+    height: auto;
+}
+
+.product-head {
+    /* background-color: yellowgreen; */
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 120px;
+    color: white;
+    font-family: "Kaushan Script", cursive;
+}
+
+.menu-container {
+    /* background-color: yellowgreen; */
+    width: 95%;
+    height: 65%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.first-menu {
+    text-align: center;
+}
+
+
+.first-btn button {
+    margin-block: 20px;
+    width: 200px;
+    height: 45px;
+    background-color: rgb(250, 170, 184);
+    border: none;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.first-btn button:hover {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.first-img img {
+    width: 200px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+
+/* text section */
+
+.text-header {
+    /* background: linear-gradient(135deg, #640010, #a50018, #cc001f); */
+    width: 100%;
+    height: 40vh;
+}
+
+.text-main-container {
+    /* background-color: yellowgreen; */
+    width: 70%;
+    height: 40vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    color: white;
+}
+
+.globelly h1 {
+    font-family: "Kaushan Script", cursive;
+}
+
+.no-matter p {
+    line-height: 1.5;
+    color: rgb(207, 190, 190);
+}
+
+
+/* oreo container */
+
+.oreo-container {
+    /* background: linear-gradient(135deg, #640010, #a50018, #cc001f); */
+    width: 100%;
+    height: 100vh;
+}
+
+.oreo-main-container {
+    /* background-color: yellowgreen; */
+    width: 90%;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.oreo-left {
+    /* background-color: pink; */
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    height: 360px;
+    justify-content: space-around;
+    color: white;
+}
+
+.oreo-left h5 {
+    font-family: "Kaushan Script", cursive;
+    font-size: 20px;
+}
+
+.oreo-left h1 {
+    font-family: "Kaushan Script", cursive;
+    font-size: 45px;
+}
+
+.see-tbn {
+    text-decoration: none;
+}
+
+.see-brand {
+    background-color: rgb(166, 126, 245);
+    color: white;
+    width: 230px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.see-brand:hover {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+
+}
+
+.see-brand p,
+.fa-solid {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.oreo-right img {
+    max-width: auto;
+    height: 400px;
+    transition: all 0.5s ease;
+}
+
+.oreo-right img:hover {
+    transform: rotate(360deg) scale(0.8)
+}
+
+/* ice cream choose */
+
+.browse-container {
+    /* background: linear-gradient(135deg, #640010, #a50018, #cc001f); */
+    width: 100%;
+    min-height: 100vh;
+}
+
+.arrow-container {
+    /* background-color: #fff; */
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    width: 95%;
+    min-height: 25vh;
+    align-items: center;
+}
+
+.arrow-container h1 {
+    font-family: "Kaushan Script", cursive;
+    color: white;
+    border-bottom: 3px solid white;
+}
+
+.outshine {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.outshine:hover {
+    transform: rotate(360deg);
+}
+
+.browse-main-container {
+    /* background-color: yellowgreen; */
+    width: 95%;
+    height: 70vh;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+}
+
+.bars-one {
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+    color: white;
+}
+
+
+.bars-one p {
+    line-height: 2;
+}
+
+.go-ice {
+    /* background-color: #fff; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    height: 55px;
+}
+
+
+.bars-img img {
+    width: 250px;
+    height: 200px;
+    border-radius: 8px;
+    border-bottom-right-radius: 60px;
+    transition: all 0.3s ease;
+}
+
+.bars-img img:hover {
+    transform: scale(0.9);
+}
+
+
+/* VITAMIN ICE CONTAINER */
+
+.vitamin-main-container {
+    background-color: #fff;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.fruit p {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: "Kaushan Script", cursive;
+    color: black;
+    border-bottom: 3px solid black;
+}
+
+
+.vitamin-container {
+    /* background-color: #fff; */
+    width: 95%;
+    height: 70%;
+    display: flex;
+    margin: 0 auto;
+}
+
+.noto-img img {
+    width: 268px;
+    height: 268px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.noto-img img:hover {
+    transform: scale(0.8);
+}
+
+.noto-text {
+    /* background-color: yellowgreen; */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 140px;
+}
+
+#straw {
+    font-weight: bold;
+}
+
+#straw:hover {
+    border-bottom: 2px solid black;
+}
+
+#rate {
+    font-weight: bold;
+}
+
+.swiggy-btn {
+    background-color: #f78302;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 10px 0;
+    width: 150px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.swiggy-btn:hover {
+    background-color: transparent;
+    border: 2px solid black;
+    color: black;
+}
+
+.zomato-btn {
+    background-color: orangered;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 10px 0;
+    width: 150px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.zomato-btn:hover {
+    background-color: transparent;
+    border: 2px solid black;
+    color: black;
+}
+
+/* choose your treat */
+
+.choose-main-container {
+    background-color: white;
+    width: 100%;
+    height: 80vh;
+}
+
+.choose-text {
+    /* background-color: yellowgreen; */
+    width: 290px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.choose-text p {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: "Kaushan Script", cursive;
+    color: black;
+    border-bottom: 3px solid black;
+}
+
+.choose-background {
+    background: linear-gradient(135deg, #640010, #a50018, #cc001f);
+    width: 100%;
+    height: 300px;
+}
+
+.choose-menu {
+    /* background-color: red; */
+    width: 95%;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.choose-one-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+.choose-one img {
+    max-width: 100%;
+    height: 200px;
+    transition: all 0.3s ease-out;
+    cursor: pointer;
+}
+
+.choose-one img:hover {
+    transform: rotate(360deg) scale(0.9);
+}
+
+.choco-btn {
+    background: linear-gradient(135deg, #a50018, #cc001f);
+    box-shadow: 0px 0px 5px 2px white;
+    width: 163px;
+    height: 45px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.choco-btn:hover {
+    transform: scale(0.9);
+}
+
+
+.choco-text {
+    display: flex;
+    gap: 10px;
+}
+
+.choco-text p {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+
+#icon-red {
+    color: white;
+}
+
+/* footer main -container */
+
+.footer-main-container {
+    padding-top: 50px;
+    background-color: #333;
+    max-width: 100%;
+    height: auto;
+    overflow-x: hidden;
+}
+
+.footer-content-container {
+    /* background-color: white; */
+    width: 90%;
+    height: 80vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-us {
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 20px;
+    width: 50%;
+    height: 60vh;
+    border-right: 1.2px solid white;
+    color: white;
+    line-height: 2;
+
+}
+
+.contact-head h3 {
+    color: rgb(139, 132, 132);
+    font-size: 17px;
+}
+
+.contact-uss {
+    height: 60vh;
+    line-height: 2;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.contact-text p {
+    font-size: 15px;
+}
+
+.contact-text p:hover {
+    color: rgb(93, 221, 93);
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+}
+
+.social-main-container {
+    /* background-color: red; */
+    width: 300px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    color: white;
+}
+
+.social-main-container:hover {
+    color: rgb(93, 221, 93);
+}
+
+/* contact page */
+
+.contact-container {
+    background-image: linear-gradient(-225deg, #B6CEE8 0%, #F578DC 100%);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-main-container {
+    background-color: #fff;
+    width: 80%;
+    height: 90%;
+    margin: 0 auto;
+    border-radius: 15px;
+    display: flex;
+}
+
+.left-contact {
+    background: linear-gradient(135deg, #640010, #a50018, #cc001f);
+    width: 40%;
+    height: 100%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.contact-navbar {
+    border-top-left-radius: 15px;
+    padding: 15px;
+}
+
+.welcome-container {
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 18px;
+    color: white;
+    line-height: 1.5;
+}
+
+.login-btn {
+    /* background-color: yellowgreen; */
+    width: 150px;
+    padding: 8px;
+    margin: 0 auto;
+    border-radius: 25px;
+    border: 1.5px solid white;
+    font-size: 13px;
+}
+
+.login-btn:hover {
+    background-color: #fff;
+    color: black;
+}
+
+.right-contact {
+    /* background-color: yellowgreen; */
+    width: 60%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    color: #a50018;
+}
+
+.facebook-social {
+    width: 150px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+}
+
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    width: 275px;
+    padding: 10px;
+    gap: 8px;
+    color: white;
+}
+
+.input-section input {
+    padding: 10px;
+    background-color: #a50018;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    font-family: "Kaushan Script", cursive;
+    border: 1.5px solid black;
+}
+
+.input-section input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.login-btn-two {
+    background-color: #a50018;
+    padding: 10px;
+    width: 150px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+    border: 2px solid black;
+    font-size: 13px;
+}
+
+.login-btn-two:hover {
+    background-color: #fff;
+    color: black;
+}
+
+
+/* pink section */
+
+.stock-btn {
+    background-color: #a50018;
+    width: 140px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.stock-text p {
+    background-color: #a50018;
+    width: 130px;
+    padding: 8px;
+    border-radius: 20px;
+    border: 3px solid white;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* gelatos section */
+
+.gelatos-main-container {
+    overflow-x: hidden;
+    max-width: 100vw;
+    height: 100vh;
+    /* background-color: yellowgreen; */
+    padding-top: 200px;
+    background-image: linear-gradient(-225deg, #2CD8D5 0%, #C5C1FF 56%, #FFBAC3 100%);
+}
+
+.gelatos-container {
+    width: 80%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-gelatos {
+    /* background-color: yellow; */
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 100px;
+}
+
+.left-border {
+    width: 265px;
+    height: 320px;
+    border: 2px solid rgb(105, 98, 98);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.left-main img {
+    width: 250px;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.left-main-content {
+    /* background-color: white; */
+    width: 270px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gelatos-btn {
+    background-color: rgb(255, 181, 253);
+    padding: 12px;
+    width: 150px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 14px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.right-gel {
+    /* background-color: red; */
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+    
+}
+
+.right-border {
+    padding: 10px;
+    /* background-color: yellowgreen; */
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    border: 2px solid rgb(105, 98, 98);
+    border-radius: 15px;
+}
+
+.right-gelatos-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rating-gelatos {
+    display: flex;
+    font-size: 14px;
+    gap: 5px;
+    align-items: center;
+    color: rgb(124, 121, 121);
+}
+
+.rating-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    background-color: green;
+    width: 52px;
+    height: 25px;
+    gap: 2px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+
+#star {
+    font-size: 10px;
+}
+
+.no-return-main {
+    display: flex;
+}
+
+#noto-color {
+    color: rgb(124, 121, 121);
+}
+
+#pc {
+    font-weight: bold;
+    color: #585656;
+}
+
+#amul {
+    font-size: 14px;
+}
+
+.fa-heart {
+    color: rgb(247, 130, 150);
+}
+
+#mrp {
+    font-size: 20px;
+    color: rgb(124, 121, 121);
+}
+
+#big {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+
+.cuppon-bold {
+    color: rgb(124, 121, 121);
+    display: flex;
+    text-align: center;
+    gap: 5px;
+}
+
+.assured-main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.assured {
+    display: flex;
+    gap: 5px;
+    font-size: 14px;
+    align-items: center;
+}
+
+#right-img {
+    font-size: 10px;
+    color: rgb(226, 26, 60);
+}
+
+.assured img {
+    width: 32px;
+    height: 30px;
+}
+
+.no-return-main {
+    /* background-color: yellowgreen; */
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.return-one {
+    background-color: #f0efef;
+    width: 96px;
+    height: 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.return-one img {
+    width: 44px;
+    height: 44px;
+}
+
+/* see section showing result */
+
+.order-main-container {
+    max-width: 100vw;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.show-container {
+    /* background-color: red; */
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.for p {
+    font-weight: bold;
+}
+
+.order-i-btn {
+    background: #a50018;
+    padding: 6px;
+    width: 125px;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 6px;
+    color: white;
+}
+
+.menu-ice-container {
+    /* background-color: yellow; */
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-menu {
+    width: 151px;
+    height: 280px;
+    border: 1px solid rgb(189, 183, 183);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.card-menu-img img{
+    width: 135.33px;
+    height: 149.33px;
+}
+
+.card-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#parak {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#ml {
+    font-size: 13px;
+    font-weight: bold;
+    color: rgb(152, 149, 149);
+}
+
+#seven {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#rupees {
+    font-size: 12px;
+}
+
+.card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-add-btn {
+    background-color: rgb(235, 244, 219);
+    padding: 6px;
+    width: 60px;
+    text-align: center;
+    font-size: 13px;
+    border-radius: 4px;
+    border: 1px solid green;
+    color: green;
+}
+
+.your-img {
+    /* background-color: yellowgreen; */
+    padding-top: 100px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.your-img img {
+    width: 912px;
+    height: 132px;
+}
+

@@ -1,0 +1,140 @@
+@media (max-width:480px) {
+    .left-red {
+        display: none;
+    }
+    .ice-main-container {
+        padding-top: 90px;
+        flex-direction: column-reverse;
+        overflow-x: hidden;
+        display: none;
+    }
+    .ice-left-container {
+        width: 100%;
+        
+    }
+    .menu-main-container {
+        padding-top: 80px;
+    }
+    .menu-container {
+        flex-direction: column;
+    }
+    .oreo-container {
+        height: auto;
+    }
+    .oreo-main-container {
+        flex-direction: column-reverse;
+        height: auto;
+    }
+    .oreo-left {
+        text-align: center;
+        align-items: center;
+        padding: 8px;
+        gap: 15px;
+    }
+    .oreo-right img {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        padding-top: 50px;
+    }
+    .browse-container {
+        padding-top: 24px;
+    }
+    .browse-main-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .arrow-container {
+        text-align: center;
+    }
+    .outshine {
+        display: none;
+    }
+    .bars-one {
+        text-align: center;
+        align-items: center;
+    }
+    .vitamin-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .fruit p {
+        text-align: center;
+        padding-top: 30px;
+    }
+    .noto-one {
+        padding: 20px 0px;
+    }
+    .noto-img img {
+        width: 100%;
+    }
+    .choose-main-container {
+        height: auto;
+        padding-top: 30px;
+    }
+    .choose-background {
+        height: auto;
+    }
+    .choose-menu {
+        height: auto;
+        flex-direction: column;
+        padding-block: 24px;
+    }
+    .choose-one-text {
+        margin-bottom: 20px;
+    }
+    .footer-main-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .footer-content-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .contact-us {
+        border: none;
+        justify-content: center;
+        height: auto;
+    }
+    .contact-uss {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+    .gelatos-container {
+        flex-direction: column;
+    }
+    .left-gelatos {
+        padding-bottom: 15px;
+    }
+    .no-return-main {
+        display: none;
+    }
+    .right-gel {
+        padding-bottom: 20px;
+    }
+    .right-border {
+        width: 100%;
+    }
+    .order-main-container {
+        flex-direction: column;
+    }
+    .menu-ice-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .your-img {
+        display: none;
+    }
+    .show-container {
+        padding-top: 100px;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
